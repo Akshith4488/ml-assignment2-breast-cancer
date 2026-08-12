@@ -30,7 +30,7 @@ interactive Streamlit web application.
 
 ## c. GitHub Repository Link
 
-> **[REPLACE WITH YOUR GITHUB REPO URL, e.g. https://github.com/<your-username>/ml-assignment2-breast-cancer]**
+> https://github.com/Akshith4488/ml-assignment2-breast-cancer
 
 ## d. Models Used
 
@@ -91,7 +91,7 @@ streamlit run app.py
 
 ## g. Live Streamlit App
 
-> **[REPLACE WITH YOUR DEPLOYED STREAMLIT CLOUD URL]**
+> https://ml-assignment2-breast-cancer-kslg85fypsgusafyeft6ul.streamlit.app/
 
 ## h. BITS Virtual Lab Execution
 
